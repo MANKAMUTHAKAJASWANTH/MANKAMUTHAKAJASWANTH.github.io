@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO -->
+  <title>Mankamuthaka Jaswanth | Java Developer &amp; Software Developer</title>
+  <meta name="description" content="Portfolio of Mankamuthaka Jaswanth, a B.Tech ECE student passionate about Java, Python, SQL, software development, problem solving, and AI-based projects." />
+  <meta name="keywords" content="Mankamuthaka Jaswanth, Java Developer, Software Developer, B.Tech ECE, Python, SQL, VisionGuard, Logic Gate AI, SRM Chennai" />
+  <meta name="author" content="Mankamuthaka Jaswanth" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mankamuthaka Jaswanth | Java Developer &amp; Software Developer" />
+  <meta property="og:description" content="B.Tech ECE student | Java Developer | AI Projects | Hackathon Winner | Problem Solver" />
+  <meta property="og:url" content="https://mankamuthakajaswanth.dev" />
+  <meta property="og:site_name" content="Mankamuthaka Jaswanth Portfolio" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mankamuthaka Jaswanth | Java Developer" />
+  <meta name="twitter:description" content="Java Developer | Software Developer | B.Tech ECE | SRM Chennai" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Fonts (preconnect for performance) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+
+  <!-- Three.js (for 3D scenes) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+</head>
+
+<body>
+
+<!-- ══════════════════════════════════════
+     PRELOADER
+══════════════════════════════════════ -->
+<div id="preloader" role="status" aria-label="Loading">
+  <div class="preloader-logo">MJ</div>
+  <div class="preloader-bar">
+    <div class="preloader-bar-fill"></div>
+  </div>
+</div>
+
+<!-- Particle Canvas -->
+<canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════ -->
+<header>
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" aria-label="Mankamuthaka Jaswanth — Home">MJ</a>
+
+      <!-- Desktop Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#hero"           class="nav-link active">Home</a></li>
+        <li><a href="#about"          class="nav-link">About</a></li>
+        <li><a href="#skills"         class="nav-link">Skills</a></li>
+        <li><a href="#projects"       class="nav-link">Projects</a></li>
+        <li><a href="#education"      class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#achievements"   class="nav-link">Achievements</a></li>
+        <li><a href="#contact"        class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark mode">
+          <span class="icon-sun" aria-hidden="true">☀️</span>
+          <span class="icon-moon" aria-hidden="true">🌙</span>
+        </button>
+        <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile Navigation -->
+<nav id="mobile-nav" class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+  <a href="#hero"           class="mobile-nav-link active">Home</a>
+  <a href="#about"          class="mobile-nav-link">About</a>
+  <a href="#skills"         class="mobile-nav-link">Skills</a>
+  <a href="#projects"       class="mobile-nav-link">Projects</a>
+  <a href="#education"      class="mobile-nav-link">Education</a>
+  <a href="#certifications" class="mobile-nav-link">Certifications</a>
+  <a href="#achievements"   class="mobile-nav-link">Achievements</a>
+  <a href="#contact"        class="mobile-nav-link">Contact</a>
+</nav>
+
+<!-- ══════════════════════════════════════
+     HERO SECTION
+══════════════════════════════════════ -->
+<section id="hero" aria-label="Hero introduction">
+  <!-- Background -->
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-grid"></div>
+    <div class="hero-radial"></div>
+    <div class="hero-radial-2"></div>
+  </div>
+
+  <div class="hero-inner">
+    <!-- Content -->
+    <div class="hero-content">
+      <div class="hero-greeting">
+        <span class="hero-wave">👋</span>
+        <span>Hello, I'm</span>
+      </div>
+
+      <h1 class="hero-name">
+        Mankamuthaka<br/>
+        <span class="highlight">Jaswanth</span>
+      </h1>
+
+      <div class="hero-title" aria-label="Professional title">
+        <span class="hero-title-badge">Java Developer</span>
+        <span style="color: var(--text-muted);">|</span>
+        <span class="hero-title-badge">Software Developer</span>
+        <span class="hero-cursor" aria-hidden="true"></span>
+      </div>
+
+      <p class="hero-description">
+        B.Tech ECE student passionate about Java, Python, SQL, problem solving,
+        and building efficient, user-focused software applications.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary btn-lg" id="btn-view-projects">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+          View My Projects
+        </a>
+        <a href="assets/resume.pdf" download="Mankamuthaka_Jaswanth_Resume.pdf" class="btn btn-outline btn-lg" id="btn-resume" aria-label="Download Resume (PDF)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Resume
+        </a>
+      </div>
+
+      <!-- Social Links -->
+      <div class="hero-socials" role="list" aria-label="Social profiles">
+        <a href="https://www.linkedin.com/in/mankamuthaka-jaswanth-b32b5033b/"
+           target="_blank" rel="noopener noreferrer"
+           class="social-link" role="listitem" aria-label="LinkedIn profile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+          </svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/MANKAMUTHAKAJASWANTH"
+           target="_blank" rel="noopener noreferrer"
+           class="social-link" role="listitem" aria-label="GitHub profile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+          GitHub
+        </a>
+        <a href="mailto:jaswanthmankamuthaka@gmail.com"
+           class="social-link" role="listitem" aria-label="Send email">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          Email
+        </a>
+      </div>
+    </div>
+
+    <!-- 3D Hero Visual -->
+    <div class="hero-visual" aria-hidden="true">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Floating Technology Pills -->
+      <div class="hero-floating-pills">
+        <div class="floating-pill" style="top:8%; left:2%;">
+          <span class="pill-dot" style="background:#f89820;"></span> Java
+        </div>
+        <div class="floating-pill" style="top:18%; right:0%;">
+          <span class="pill-dot" style="background:#3776ab;"></span> Python
+        </div>
+        <div class="floating-pill" style="bottom:28%; left:0%;">
+          <span class="pill-dot" style="background:#336791;"></span> SQL
+        </div>
+        <div class="floating-pill" style="bottom:10%; right:4%;">
+          <span class="pill-dot" style="background:#10b981;"></span> OOP
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     QUICK STATS
+══════════════════════════════════════ -->
+<section id="stats" aria-label="Quick statistics">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card tilt-card" aria-label="CGPA: 9.69">
+        <span class="stat-icon" aria-hidden="true">🎓</span>
+        <div class="stat-number" data-target="9.69">9.69</div>
+        <div class="stat-label">CGPA</div>
+      </div>
+      <div class="stat-card tilt-card" aria-label="2 Hackathon 2nd Prize Achievements">
+        <span class="stat-icon" aria-hidden="true">🏆</span>
+        <div class="stat-number" data-target="2">2+</div>
+        <div class="stat-label">Hackathon Prizes</div>
+      </div>
+      <div class="stat-card tilt-card" aria-label="35+ LeetCode Problems Solved">
+        <span class="stat-icon" aria-hidden="true">💻</span>
+        <div class="stat-number" data-target="35">35+</div>
+        <div class="stat-label">LeetCode Problems</div>
+      </div>
+      <div class="stat-card tilt-card" aria-label="2 Featured Projects">
+        <span class="stat-icon" aria-hidden="true">🚀</span>
+        <div class="stat-number" data-target="2">2+</div>
+        <div class="stat-label">Featured Projects</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     ABOUT SECTION
+══════════════════════════════════════ -->
+<section id="about" class="section" aria-labelledby="about-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Get to Know Me</div>
+      <h2 class="section-title" id="about-heading">About Me</h2>
+      <div class="gradient-divider"></div>
+    </div>
+
+    <div class="about-grid">
+      <!-- Text -->
+      <div class="about-text">
+        <p>
+          I am Mankamuthaka Jaswanth, a B.Tech student in Electronics and Communication
+          Engineering at <strong>SRM Institute of Science and Technology</strong>. I have a
+          strong interest in Java and Software Development, with a focus on problem solving,
+          object-oriented programming, Python, SQL, and building efficient applications.
+        </p>
+        <p>
+          I enjoy learning new technologies, developing practical projects, participating
+          in hackathons, and continuously improving my coding skills. My goal is to start
+          my career as a Java Developer and grow into a strong software professional.
+        </p>
+
+        <div class="about-tech-badges" role="list" aria-label="Core technologies">
+          <span class="tech-badge" role="listitem">☕ Java</span>
+          <span class="tech-badge cyan" role="listitem">🐍 Python</span>
+          <span class="tech-badge violet" role="listitem">🗄️ SQL</span>
+          <span class="tech-badge green" role="listitem">🔷 OOP</span>
+          <span class="tech-badge" role="listitem">⬡ Git</span>
+          <span class="tech-badge cyan" role="listitem">🐙 GitHub</span>
+          <span class="tech-badge violet" role="listitem">🧩 Problem Solving</span>
+        </div>
+      </div>
+
+      <!-- Profile Card -->
+      <div class="profile-card tilt-card" aria-label="Profile information">
+        <div class="profile-card-glow" aria-hidden="true"></div>
+        <div class="profile-avatar" aria-label="MJ initials avatar">MJ</div>
+        <h3 class="profile-name">Mankamuthaka Jaswanth</h3>
+        <p class="profile-uni">Electronics &amp; Communication Engineering</p>
+
+        <div class="profile-info-rows" role="list">
+          <div class="profile-info-row" role="listitem">
+            <span class="profile-info-label">🏛️ Institution</span>
+            <span class="profile-info-value">SRM IST</span>
+          </div>
+          <div class="profile-info-row" role="listitem">
+            <span class="profile-info-label">📅 Batch</span>
+            <span class="profile-info-value">2023 – 2027</span>
+          </div>
+          <div class="profile-info-row" role="listitem">
+            <span class="profile-info-label">📍 Location</span>
+            <span class="profile-info-value">Chennai, TN</span>
+          </div>
+          <div class="profile-info-row" role="listitem">
+            <span class="profile-info-label">⭐ CGPA</span>
+            <span class="profile-info-value cgpa-value">9.69</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     SKILLS SECTION
+══════════════════════════════════════ -->
+<section id="skills" class="section" aria-labelledby="skills-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">What I Work With</div>
+      <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+      <div class="gradient-divider"></div>
+    </div>
+
+    <div class="skills-categories">
+
+      <!-- Programming Languages -->
+      <div class="skill-category">
+        <h3>
+          <span class="skill-category-icon" style="background:rgba(248,152,32,0.12);">💻</span>
+          Programming Languages
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-card tilt-card" role="article" aria-label="Java programming language">
+            <span class="skill-icon" aria-hidden="true">☕</span>
+            <div class="skill-name">Java</div>
+            <div class="skill-desc">Primary programming language with strong focus on OOP and clean code</div>
+          </div>
+          <div class="skill-card tilt-card" role="article" aria-label="Python programming language">
+            <span class="skill-icon" aria-hidden="true">🐍</span>
+            <div class="skill-name">Python</div>
+            <div class="skill-desc">Used for AI/ML projects, data processing, and scripting</div>
+          </div>
+          <div class="skill-card tilt-card" role="article" aria-label="SQL database language">
+            <span class="skill-icon" aria-hidden="true">🗄️</span>
+            <div class="skill-name">SQL</div>
+            <div class="skill-desc">Relational databases, queries, and data management</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Java / Programming Concepts -->
+      <div class="skill-category">
+        <h3>
+          <span class="skill-category-icon" style="background:rgba(99,102,241,0.12);">🔷</span>
+          Java / Programming Concepts
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">🏗️</span>
+            <div class="skill-name">Object-Oriented Programming</div>
+            <div class="skill-desc">Encapsulation, inheritance, polymorphism, abstraction</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">⚠️</span>
+            <div class="skill-name">Exception Handling</div>
+            <div class="skill-desc">Robust error management in Java applications</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">🌲</span>
+            <div class="skill-name">Data Structures</div>
+            <div class="skill-desc">Arrays, lists, stacks, queues, hash tables, trees</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">🧩</span>
+            <div class="skill-name">Problem Solving</div>
+            <div class="skill-desc">Analytical thinking and algorithmic approaches</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">⚙️</span>
+            <div class="skill-name">JDK</div>
+            <div class="skill-desc">Java Development Kit — core Java development tools</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Libraries -->
+      <div class="skill-category">
+        <h3>
+          <span class="skill-category-icon" style="background:rgba(6,182,212,0.12);">📦</span>
+          Libraries
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">📚</span>
+            <div class="skill-name">java.lang</div>
+            <div class="skill-desc">Core Java classes: String, Math, System, Object</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">🛠️</span>
+            <div class="skill-name">java.util</div>
+            <div class="skill-desc">Collections, data structures, utilities</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">📂</span>
+            <div class="skill-name">java.io</div>
+            <div class="skill-desc">File and stream I/O operations</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">🔢</span>
+            <div class="skill-name">NumPy</div>
+            <div class="skill-desc">Numerical computing for Python AI/ML projects</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">🐼</span>
+            <div class="skill-name">Pandas</div>
+            <div class="skill-desc">Data manipulation and analysis in Python</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Platforms & Tools -->
+      <div class="skill-category">
+        <h3>
+          <span class="skill-category-icon" style="background:rgba(139,92,246,0.12);">🔧</span>
+          Platforms &amp; Tools
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">💙</span>
+            <div class="skill-name">VS Code</div>
+            <div class="skill-desc">Primary IDE for Java and Python development</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">⬡</span>
+            <div class="skill-name">Git</div>
+            <div class="skill-desc">Version control and collaborative development</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">🐙</span>
+            <div class="skill-name">GitHub</div>
+            <div class="skill-desc">Code hosting, project collaboration, and sharing</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">🤖</span>
+            <div class="skill-name">Arduino IDE</div>
+            <div class="skill-desc">Microcontroller programming for IoT integration</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Technical Skills -->
+      <div class="skill-category">
+        <h3>
+          <span class="skill-category-icon" style="background:rgba(245,158,11,0.12);">⚡</span>
+          Core Technical Skills
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">📡</span>
+            <div class="skill-name">Analog Electronics</div>
+            <div class="skill-desc">Circuits, amplifiers, signal processing fundamentals</div>
+          </div>
+          <div class="skill-card tilt-card">
+            <span class="skill-icon">🔌</span>
+            <div class="skill-name">Digital Electronics</div>
+            <div class="skill-desc">Logic gates, Boolean algebra, CMOS, combinational circuits</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="skill-category">
+        <h3>
+          <span class="skill-category-icon" style="background:rgba(16,185,129,0.12);">🌟</span>
+          Soft Skills
+        </h3>
+        <div class="soft-skills-grid" role="list">
+          <div class="soft-skill-tag" role="listitem">🧩 Problem Solving</div>
+          <div class="soft-skill-tag" role="listitem">👥 Leadership</div>
+          <div class="soft-skill-tag" role="listitem">🤝 Team Collaboration</div>
+          <div class="soft-skill-tag" role="listitem">⚡ Rapid Learning</div>
+          <div class="soft-skill-tag" role="listitem">🔄 Adaptability</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     PROJECTS SECTION
+══════════════════════════════════════ -->
+<section id="projects" class="section" aria-labelledby="projects-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">What I've Built</div>
+      <h2 class="section-title" id="projects-heading">Featured Projects</h2>
+      <p class="section-subtitle">Real-world applications built with Java, Python, AI, and hardware integration.</p>
+      <div class="gradient-divider"></div>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- VisionGuard -->
+      <article class="project-card" data-modal="visionguard" tabindex="0" role="button"
+               aria-label="VisionGuard project — click to view details"
+               onkeydown="if(event.key==='Enter'||event.key===' ')this.click()">
+        <div class="project-visual">
+          <canvas id="visionguard-canvas" class="project-canvas" aria-hidden="true"></canvas>
+          <div class="project-category-badge">AI / Computer Vision / IoT</div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">VisionGuard</h3>
+          <div class="project-subtitle">AI Face Recognition &amp; Security Alert System</div>
+          <p class="project-description">
+            Developed an AI-based system to identify authorized users and help prevent
+            unauthorized access using face recognition, hardware alerts, and a centralized
+            monitoring dashboard.
+          </p>
+          <div class="project-tech-stack" role="list" aria-label="Technologies used">
+            <span class="tech-tag python" role="listitem">Python</span>
+            <span class="tech-tag" role="listitem">OpenCV</span>
+            <span class="tech-tag ml" role="listitem">Face Recognition</span>
+            <span class="tech-tag db" role="listitem">Supabase</span>
+            <span class="tech-tag db" role="listitem">PostgreSQL</span>
+            <span class="tech-tag" role="listitem">Arduino Uno</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://visionguard-security.netlify.app/" target="_blank" rel="noopener noreferrer"
+               class="btn btn-primary btn-sm" aria-label="VisionGuard live demo"
+               onclick="event.stopPropagation()">
+              🌐 Live Demo
+            </a>
+            <button class="btn btn-ghost btn-sm" aria-label="View VisionGuard project details">
+              View Details →
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Logic Gate Identifier -->
+      <article class="project-card" data-modal="logicgate" tabindex="0" role="button"
+               aria-label="AI Logic Gate Identifier project — click to view details"
+               onkeydown="if(event.key==='Enter'||event.key===' ')this.click()">
+        <div class="project-visual">
+          <canvas id="logicgate-canvas" class="project-canvas" aria-hidden="true"></canvas>
+          <div class="project-category-badge">Machine Learning / Python</div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">AI-Assisted Logic Gate Identifier</h3>
+          <div class="project-subtitle">Machine Learning Based Digital Logic Gate Classification</div>
+          <p class="project-description">
+            Developed a machine learning-based system to classify digital logic gates
+            using input-output patterns, combining Python, NumPy, Pandas, and digital
+            electronics knowledge.
+          </p>
+          <div class="project-tech-stack" role="list" aria-label="Technologies used">
+            <span class="tech-tag python" role="listitem">Python</span>
+            <span class="tech-tag ml" role="listitem">Machine Learning</span>
+            <span class="tech-tag" role="listitem">NumPy</span>
+            <span class="tech-tag" role="listitem">Pandas</span>
+            <span class="tech-tag db" role="listitem">Digital Electronics</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/MANKAMUTHAKAJASWANTH/gate-logic-ai" target="_blank" rel="noopener noreferrer"
+               class="btn btn-primary btn-sm" aria-label="View Logic Gate AI on GitHub"
+               onclick="event.stopPropagation()">
+              ⬡ View on GitHub
+            </a>
+            <button class="btn btn-ghost btn-sm" aria-label="View Logic Gate project details">
+              View Details →
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     EDUCATION SECTION
+══════════════════════════════════════ -->
+<section id="education" class="section" aria-labelledby="education-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Academic Background</div>
+      <h2 class="section-title" id="education-heading">Education</h2>
+      <div class="gradient-divider"></div>
+    </div>
+
+    <div class="timeline" role="list">
+
+      <!-- SRM -->
+      <div class="timeline-item" role="listitem">
+        <div class="timeline-node" aria-hidden="true">🎓</div>
+        <div class="edu-card">
+          <div class="edu-header">
+            <h3 class="edu-institution">SRM Institute of Science and Technology</h3>
+            <span class="edu-period">2023 – 2027</span>
+          </div>
+          <div class="edu-degree">B.Tech — Electronics and Communication Engineering</div>
+          <div class="edu-location">📍 Chennai, Tamil Nadu, India</div>
+          <div class="edu-score">⭐ CGPA: 9.69</div>
+        </div>
+      </div>
+
+      <!-- Narayana Junior College -->
+      <div class="timeline-item" role="listitem">
+        <div class="timeline-node" aria-hidden="true">📗</div>
+        <div class="edu-card">
+          <div class="edu-header">
+            <h3 class="edu-institution">Narayana Junior College</h3>
+            <span class="edu-period">Jun 2021 – May 2023</span>
+          </div>
+          <div class="edu-degree">MPC — Board of Intermediate Education, Andhra Pradesh</div>
+          <div class="edu-location">📍 Anantapur, Andhra Pradesh, India</div>
+          <div class="edu-score">🏅 939 / 1000</div>
+        </div>
+      </div>
+
+      <!-- Narayana High School -->
+      <div class="timeline-item" role="listitem">
+        <div class="timeline-node" aria-hidden="true">📘</div>
+        <div class="edu-card">
+          <div class="edu-header">
+            <h3 class="edu-institution">Narayana English Medium High School</h3>
+            <span class="edu-period">Apr 2021</span>
+          </div>
+          <div class="edu-degree">Board of Secondary Education, Andhra Pradesh</div>
+          <div class="edu-location">📍 Anantapur, Andhra Pradesh, India</div>
+          <div class="edu-score">🏅 596 / 600</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CERTIFICATIONS SECTION
+══════════════════════════════════════ -->
+<section id="certifications" class="section" aria-labelledby="certs-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Credentials</div>
+      <h2 class="section-title" id="certs-heading">Certifications</h2>
+      <div class="gradient-divider"></div>
+    </div>
+
+    <div class="cert-grid">
+
+      <div class="cert-card" role="article" aria-label="Programming using Java certification">
+        <div class="cert-icon-wrap" aria-hidden="true">☕</div>
+        <div class="cert-body">
+          <h3 class="cert-title">Programming using Java</h3>
+          <div class="cert-provider">Java Programming</div>
+          <div class="cert-date">📅 March 2026</div>
+          <p class="cert-desc">
+            Completed Programming using Java course, gaining a strong foundation in
+            OOP, data structures, exception handling, and problem solving.
+          </p>
+        </div>
+      </div>
+
+      <div class="cert-card" role="article" aria-label="Python certification">
+        <div class="cert-icon-wrap" aria-hidden="true">🐍</div>
+        <div class="cert-body">
+          <h3 class="cert-title">Python</h3>
+          <div class="cert-provider">Taj Computer Education</div>
+          <div class="cert-date">📅 January 2026</div>
+          <p class="cert-desc">
+            Completed a Python Programming course from basics to advanced concepts,
+            strengthening core programming and problem-solving skills.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     ACHIEVEMENTS SECTION
+══════════════════════════════════════ -->
+<section id="achievements" class="section" aria-labelledby="achievements-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Recognition</div>
+      <h2 class="section-title" id="achievements-heading">Achievements</h2>
+      <p class="section-subtitle">Competing, building, and earning recognition through dedication.</p>
+      <div class="gradient-divider"></div>
+    </div>
+
+    <!-- Trophy Cards -->
+    <div class="achievements-main">
+
+      <div class="trophy-card" role="article" aria-label="KALAM'25 Hackathon 2nd Prize">
+        <div class="trophy-visual" aria-hidden="true">🏆</div>
+        <div class="trophy-event">KALAM'25 Hackathon</div>
+        <div class="trophy-prize">2nd Prize</div>
+        <p class="trophy-project">AI-Assisted Logic Gate Identifier</p>
+        <div class="trophy-category">
+          <span class="trophy-tag">Hackathon</span>
+          <span class="trophy-tag">AI</span>
+          <span class="trophy-tag">Digital Electronics</span>
+        </div>
+      </div>
+
+      <div class="trophy-card" role="article" aria-label="TINKATHON 2nd Prize">
+        <div class="trophy-visual" aria-hidden="true">🥇</div>
+        <div class="trophy-event">TINKATHON — SRM Ramapuram</div>
+        <div class="trophy-prize">2nd Prize</div>
+        <p class="trophy-project">CMOS-Based Technology Quiz</p>
+        <div class="trophy-category">
+          <span class="trophy-tag">Technical Quiz</span>
+          <span class="trophy-tag">CMOS</span>
+          <span class="trophy-tag">Electronics</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- LeetCode Achievement -->
+    <div class="leetcode-card" role="article" aria-label="LeetCode problem solving achievement">
+      <div class="leetcode-icon" aria-hidden="true">💻</div>
+      <div class="leetcode-body">
+        <div class="leetcode-count" aria-label="35 plus LeetCode problems solved">35+</div>
+        <h3>LeetCode Problems Solved</h3>
+        <p>Solved 35+ problems covering <strong>Arrays</strong>, <strong>Hash Tables</strong>, and <strong>Strings</strong> — building strong algorithmic foundations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     BEYOND CODING
+══════════════════════════════════════ -->
+<section id="beyond" class="section" aria-labelledby="beyond-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Outside the IDE</div>
+      <h2 class="section-title" id="beyond-heading">Beyond Coding</h2>
+      <div class="gradient-divider"></div>
+    </div>
+
+    <div class="beyond-grid">
+      <div class="beyond-card" role="article">
+        <div class="beyond-icon" aria-hidden="true">🧠</div>
+        <div class="beyond-text">
+          <h4>Technical Competitions</h4>
+          <p>Participated in technical quizzes and inter-college competitions</p>
+        </div>
+      </div>
+      <div class="beyond-card" role="article">
+        <div class="beyond-icon" aria-hidden="true">🚀</div>
+        <div class="beyond-text">
+          <h4>Hackathons</h4>
+          <p>Competed in hackathons, turning ideas into working prototypes</p>
+        </div>
+      </div>
+      <div class="beyond-card" role="article">
+        <div class="beyond-icon" aria-hidden="true">☕</div>
+        <div class="beyond-text">
+          <h4>Java Development</h4>
+          <p>Contributed to Java development, debugging, and code reviews</p>
+        </div>
+      </div>
+      <div class="beyond-card" role="article">
+        <div class="beyond-icon" aria-hidden="true">🧩</div>
+        <div class="beyond-text">
+          <h4>Problem Solving</h4>
+          <p>Strengthening algorithmic thinking through daily coding practice</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CURRENT FOCUS
+══════════════════════════════════════ -->
+<section id="focus" class="section" aria-labelledby="focus-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Right Now</div>
+      <h2 class="section-title" id="focus-heading">Currently Building &amp; Learning</h2>
+      <p class="section-subtitle">Continuously growing my skills across these areas.</p>
+      <div class="gradient-divider"></div>
+    </div>
+
+    <div class="focus-cards" role="list">
+      <div class="focus-card" role="listitem"><span class="focus-card-icon">☕</span> Java Development</div>
+      <div class="focus-card" role="listitem"><span class="focus-card-icon">🐍</span> Python</div>
+      <div class="focus-card" role="listitem"><span class="focus-card-icon">🗄️</span> SQL</div>
+      <div class="focus-card" role="listitem"><span class="focus-card-icon">🌲</span> Data Structures</div>
+      <div class="focus-card" role="listitem"><span class="focus-card-icon">🧩</span> Problem Solving</div>
+      <div class="focus-card" role="listitem"><span class="focus-card-icon">🏗️</span> Object-Oriented Programming</div>
+      <div class="focus-card" role="listitem"><span class="focus-card-icon">🚀</span> Software Development</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CONTACT SECTION
+══════════════════════════════════════ -->
+<section id="contact" class="section" aria-labelledby="contact-heading">
+  <div class="container">
+    <!-- Decorative orbs -->
+    <div class="glow-orb glow-orb-blue" style="width:500px;height:500px;top:-100px;left:-100px;" aria-hidden="true"></div>
+    <div class="glow-orb glow-orb-purple" style="width:400px;height:400px;bottom:-80px;right:-80px;" aria-hidden="true"></div>
+
+    <div class="contact-inner">
+      <div class="section-label" style="margin:0 auto 1.5rem;">Open to Opportunities</div>
+      <h2 class="contact-title" id="contact-heading">
+        Let's Build Something<br/>Great Together.
+      </h2>
+      <p class="contact-sub">
+        I'm open to opportunities, internships, collaborations, and software
+        development roles where I can learn, contribute, and grow.
+      </p>
+
+      <div class="contact-cta">
+        <a href="mailto:jaswanthmankamuthaka@gmail.com"
+           class="btn btn-primary btn-lg" id="btn-email-me" aria-label="Send email to Jaswanth">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          Email Me
+        </a>
+        <a href="https://www.linkedin.com/in/mankamuthaka-jaswanth-b32b5033b/"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-outline btn-lg" aria-label="Connect on LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+          </svg>
+          Connect on LinkedIn
+        </a>
+        <a href="https://github.com/MANKAMUTHAKAJASWANTH"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-ghost btn-lg" aria-label="View GitHub profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+          View GitHub
+        </a>
+      </div>
+
+      <div class="contact-details">
+        <a href="mailto:jaswanthmankamuthaka@gmail.com" class="contact-detail" aria-label="Email address">
+          📧 jaswanthmankamuthaka@gmail.com
+        </a>
+        <a href="tel:+919573670710" class="contact-detail" aria-label="Phone number">
+          📱 +91 9573670710
+        </a>
+        <span class="contact-detail" aria-label="Location">
+          📍 Chennai, Tamil Nadu, India
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-logo">MJ</div>
+    <p class="footer-title">Java Developer | Software Developer</p>
+
+    <nav class="footer-socials" aria-label="Footer social links">
+      <a href="https://www.linkedin.com/in/mankamuthaka-jaswanth-b32b5033b/"
+         target="_blank" rel="noopener noreferrer"
+         class="footer-social-btn" aria-label="LinkedIn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+          <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+        </svg>
+      </a>
+      <a href="https://github.com/MANKAMUTHAKAJASWANTH"
+         target="_blank" rel="noopener noreferrer"
+         class="footer-social-btn" aria-label="GitHub">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+        </svg>
+      </a>
+      <a href="mailto:jaswanthmankamuthaka@gmail.com"
+         class="footer-social-btn" aria-label="Email">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,13 2,6"/>
+        </svg>
+      </a>
+    </nav>
+
+    <p class="footer-copy">
+      &copy; 2026 Mankamuthaka Jaswanth. All rights reserved.<br/>
+      <span style="font-size:0.75rem; color: var(--text-muted);">Java Developer · Software Developer · B.Tech ECE · Chennai, India</span>
+    </p>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════
+     PROJECT DETAILS MODAL
+══════════════════════════════════════ -->
+<div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div>
+        <h2 id="modal-title" style="font-size:1.5rem; font-weight:800; margin-bottom:0.25rem;"></h2>
+        <div id="modal-subtitle" style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);"></div>
+        <div id="modal-category" style="font-size:0.75rem; color:var(--accent-cyan); margin-top:0.375rem; font-weight:600;"></div>
+      </div>
+      <button id="modal-close" class="modal-close" aria-label="Close modal">✕</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="modal-section">
+        <div class="modal-section-title">Problem</div>
+        <p id="modal-problem"></p>
+      </div>
+      <div class="modal-section">
+        <div class="modal-section-title">Solution</div>
+        <p id="modal-solution"></p>
+      </div>
+      <div class="modal-section">
+        <div class="modal-section-title">My Contribution</div>
+        <p id="modal-contribution"></p>
+      </div>
+      <div class="modal-section">
+        <div class="modal-section-title">Technologies</div>
+        <div id="modal-tech" class="about-tech-badges"></div>
+      </div>
+      <div class="modal-section">
+        <div class="modal-section-title">Key Features</div>
+        <div id="modal-features" class="modal-features"></div>
+      </div>
+    </div>
+
+    <div id="modal-footer" class="modal-footer"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════ -->
+<script>
+  // Non-blocking Three.js load check + fallback
+  window.addEventListener('load', function() {
+    if (!window.THREE) {
+      // Graceful fallback: hide canvases, show gradient backgrounds
+      document.querySelectorAll('canvas.project-canvas, #hero-canvas').forEach(function(c) {
+        c.style.display = 'none';
+        var fallback = document.createElement('div');
+        fallback.style.cssText = 'width:100%;height:100%;background:linear-gradient(135deg,rgba(99,102,241,0.15),rgba(6,182,212,0.1));display:flex;align-items:center;justify-content:center;font-size:3rem;';
+        fallback.textContent = c.id === 'hero-canvas' ? '💻' : c.id === 'visionguard-canvas' ? '🛡️' : '⚡';
+        c.parentNode.insertBefore(fallback, c);
+      });
+    }
+  });
+</script>
+
+<script>
+  // Resume download handler
+  document.addEventListener('DOMContentLoaded', function() {
+    var resumeBtn = document.getElementById('btn-resume');
+    if (resumeBtn) {
+      resumeBtn.addEventListener('click', function(e) {
+        // Check if resume file exists by testing fetch
+        fetch('assets/resume.pdf', { method: 'HEAD' })
+          .then(function(r) {
+            if (!r.ok) {
+              e.preventDefault();
+              alert('Resume PDF coming soon! Please contact me at jaswanthmankamuthaka@gmail.com or connect on LinkedIn.');
+            }
+          })
+          .catch(function() {
+            e.preventDefault();
+            alert('Resume PDF coming soon! Please contact me at jaswanthmankamuthaka@gmail.com or connect on LinkedIn.');
+          });
+      });
+    }
+  });
+</script>
+<script src="js/main.js" defer></script>
+<script src="js/three-hero.js" defer></script>
+<script src="js/three-projects.js" defer></script>
+
+</body>
+</html>
